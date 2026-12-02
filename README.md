@@ -1,6 +1,8 @@
 # Mansão da Chinelada
 
-Abra `project.godot` no Godot 4.7 e pressione **F5**. Cada barata vale 5 moedas. Siga as baratas que escapam pela grelha para encontrar o quarto do portal. A porta abre aos 120 abates acumulados.
+Abra `project.godot` no Godot 4.7 e pressione **F5** para iniciar **Mansão da Chinelada**, o jogo das baratas. A cena principal já está configurada em [`game/mansao/mansao.tscn`](game/mansao/mansao.tscn). Para abrir a cena manualmente, dê dois cliques nela no painel **Sistema de Arquivos** e pressione **F6**.
+
+Cada barata vale 5 moedas. Siga as baratas que escapam pela grelha para encontrar o quarto do portal. A porta abre aos 120 abates acumulados.
 
 | Comando | Ação |
 |---|---|
@@ -16,7 +18,13 @@ Abra `project.godot` no Godot 4.7 e pressione **F5**. Cada barata vale 5 moedas.
 - Em `game/mansao/combate/ajustes_armas.tres`, ajuste o arco do golpe, a distância e a velocidade do arremesso, a abertura do jato e a duração do contato necessária para abater.
 - Em `game/mansao/mundo/infestacao.tres`, ajuste a quantidade de baratas e o intervalo entre levas antes e depois da abertura. Os limites iniciais são 22 e 40.
 
-O editor conserva o nome **Taverna do Tapa** para manter o diretório de dados dos protótipos anteriores. F5 abre **Mansão da Chinelada**. O jogo alterna os arquivos `user://mansao_chinelada_0.json` e `user://mansao_chinelada_1.json` e recupera a revisão válida mais recente.
+O editor conserva o nome **Taverna do Tapa** para manter o diretório de dados dos protótipos anteriores. O jogo alterna os arquivos `user://mansao_chinelada_0.json` e `user://mansao_chinelada_1.json` e recupera a revisão válida mais recente.
+
+### Referências de design
+
+- [Balanceamento da progressão](docs/mansao-da-chinelada/balanceamento.md)
+- [Matemática 3D e desempenho](docs/mansao-da-chinelada/matematica-3d-e-desempenho.md)
+- [Game feel do combate](docs/mansao-da-chinelada/game-feel.md)
 
 ### Roteiro de validação manual
 
