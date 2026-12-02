@@ -1,0 +1,305 @@
+[gd_scene format=3 uid="uid://bl3ga3y1l6qpj"]
+
+[ext_resource type="PackedScene" path="res://game/taverna/voxel/alquimista_01.tscn" id="alquimista_01"]
+[ext_resource type="PackedScene" path="res://game/taverna/voxel/arandela.tscn" id="arandela"]
+[ext_resource type="PackedScene" path="res://game/taverna/voxel/balcao.tscn" id="balcao"]
+[ext_resource type="PackedScene" path="res://game/taverna/voxel/bebidas_do_balcao.tscn" id="bebidas_balcao"]
+[ext_resource type="PackedScene" path="res://game/taverna/voxel/lanterna.tscn" id="lanterna"]
+[ext_resource type="PackedScene" path="res://game/taverna/voxel/lareira.tscn" id="lareira"]
+[ext_resource type="PackedScene" path="res://game/taverna/voxel/mesa_duelo.tscn" id="mesa_duelo"]
+[ext_resource type="PackedScene" path="res://game/taverna/voxel/mesa_lateral.tscn" id="mesa_lateral"]
+[ext_resource type="PackedScene" path="res://game/taverna/voxel/taverneiro_01.tscn" id="taverneiro_01"]
+[ext_resource type="Texture2D" uid="uid://dfu7ln0ey5vub" path="res://game/taverna/voxel/pedra_voxel.svg" id="tile"]
+
+[sub_resource type="StandardMaterial3D" id="dark"]
+albedo_color = Color(0.188, 0.114, 0.106, 1)
+roughness = 0.89
+
+[sub_resource type="BoxMesh" id="box"]
+
+[sub_resource type="StandardMaterial3D" id="edge"]
+albedo_color = Color(0.631, 0.408, 0.243, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="oak"]
+albedo_color = Color(0.376, 0.208, 0.137, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="tile"]
+albedo_texture = ExtResource("tile")
+uv1_scale = Vector3(4, 4, 4)
+texture_filter = 0
+
+[node name="TavernaVoxel" type="Node3D" unique_id=1939402690]
+
+[node name="Piso" type="MeshInstance3D" parent="." unique_id=191023041]
+transform = Transform3D(11, 0, 0, 0, 0.24, 0, 0, 0, 9, 0, -0.12, 0)
+material_override = SubResource("dark")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_0" type="MeshInstance3D" parent="." unique_id=1011671591]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, -5.175, 0.013, 0)
+material_override = SubResource("edge")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_1" type="MeshInstance3D" parent="." unique_id=250002837]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, -4.761, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_2" type="MeshInstance3D" parent="." unique_id=402189593]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, -4.347, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_3" type="MeshInstance3D" parent="." unique_id=1861990948]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, -3.933, 0.013, 0)
+material_override = SubResource("edge")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_4" type="MeshInstance3D" parent="." unique_id=1742502823]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, -3.519, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_5" type="MeshInstance3D" parent="." unique_id=1302799428]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, -3.105, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_6" type="MeshInstance3D" parent="." unique_id=543821716]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, -2.691, 0.013, 0)
+material_override = SubResource("edge")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_7" type="MeshInstance3D" parent="." unique_id=1262949880]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, -2.277, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_8" type="MeshInstance3D" parent="." unique_id=537865655]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, -1.863, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_9" type="MeshInstance3D" parent="." unique_id=1738457369]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, -1.449, 0.013, 0)
+material_override = SubResource("edge")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_10" type="MeshInstance3D" parent="." unique_id=2139758358]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, -1.035, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_11" type="MeshInstance3D" parent="." unique_id=1290197869]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, -0.621, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_12" type="MeshInstance3D" parent="." unique_id=1869712388]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, -0.207, 0.013, 0)
+material_override = SubResource("edge")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_13" type="MeshInstance3D" parent="." unique_id=569417556]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, 0.207, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_14" type="MeshInstance3D" parent="." unique_id=1903637309]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, 0.621, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_15" type="MeshInstance3D" parent="." unique_id=1975662905]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, 1.035, 0.013, 0)
+material_override = SubResource("edge")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_16" type="MeshInstance3D" parent="." unique_id=1546134982]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, 1.449, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_17" type="MeshInstance3D" parent="." unique_id=192151531]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, 1.863, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_18" type="MeshInstance3D" parent="." unique_id=630111372]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, 2.277, 0.013, 0)
+material_override = SubResource("edge")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_19" type="MeshInstance3D" parent="." unique_id=568666140]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, 2.691, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_20" type="MeshInstance3D" parent="." unique_id=342966319]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, 3.105, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_21" type="MeshInstance3D" parent="." unique_id=709544252]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, 3.519, 0.013, 0)
+material_override = SubResource("edge")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_22" type="MeshInstance3D" parent="." unique_id=791951613]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, 3.933, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_23" type="MeshInstance3D" parent="." unique_id=1232437460]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, 4.347, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_24" type="MeshInstance3D" parent="." unique_id=550702468]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, 4.761, 0.013, 0)
+material_override = SubResource("edge")
+mesh = SubResource("box")
+
+[node name="TabuaPiso_25" type="MeshInstance3D" parent="." unique_id=1241218407]
+transform = Transform3D(0.4, 0, 0, 0, 0.026, 0, 0, 0, 9, 5.175, 0.013, 0)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="ParedeFundo" type="MeshInstance3D" parent="." unique_id=77021000]
+transform = Transform3D(11, 0, 0, 0, 3.8, 0, 0, 0, 0.25, -0.00015354156, 1.9089226, -4.5033145)
+material_override = SubResource("tile")
+mesh = SubResource("box")
+
+[node name="ParedeEsquerda" type="MeshInstance3D" parent="." unique_id=1094202323]
+transform = Transform3D(0.25, 0, 0, 0, 3.8, 0, 0, 0, 9, -5.5, 1.9, 0)
+material_override = SubResource("tile")
+mesh = SubResource("box")
+
+[node name="ParedeDireita" type="MeshInstance3D" parent="." unique_id=1158200917]
+transform = Transform3D(0.25, 0, 0, 0, 3.8, 0, 0, 0, 9, 5.5, 1.9, 0)
+material_override = SubResource("tile")
+mesh = SubResource("box")
+
+[node name="Pilar_0" type="MeshInstance3D" parent="." unique_id=146338905]
+transform = Transform3D(0.21, 0, 0, 0, 3.8, 0, 0, 0, 0.32, -5.26, 1.9, -4.3)
+material_override = SubResource("dark")
+mesh = SubResource("box")
+
+[node name="Pilar_1" type="MeshInstance3D" parent="." unique_id=2086411589]
+transform = Transform3D(0.21, 0, 0, 0, 3.8, 0, 0, 0, 0.32, -2.63, 1.9, -4.3)
+material_override = SubResource("dark")
+mesh = SubResource("box")
+
+[node name="Pilar_2" type="MeshInstance3D" parent="." unique_id=667577225]
+transform = Transform3D(0.21, 0, 0, 0, 3.8, 0, 0, 0, 0.32, 0, 1.9, -4.3)
+material_override = SubResource("dark")
+mesh = SubResource("box")
+
+[node name="Pilar_3" type="MeshInstance3D" parent="." unique_id=1425082608]
+transform = Transform3D(0.21, 0, 0, 0, 3.8, 0, 0, 0, 0.32, 2.63, 1.9, -4.3)
+material_override = SubResource("dark")
+mesh = SubResource("box")
+
+[node name="Pilar_4" type="MeshInstance3D" parent="." unique_id=1497456781]
+transform = Transform3D(0.21, 0, 0, 0, 3.8, 0, 0, 0, 0.32, 5.26, 1.9, -4.3)
+material_override = SubResource("dark")
+mesh = SubResource("box")
+
+[node name="Viga" type="MeshInstance3D" parent="." unique_id=741209270]
+transform = Transform3D(11, 0, 0, 0, 0.27, 0, 0, 0, 0.35, 0, 3.48, -4.29)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="CameraFixa" type="Camera3D" parent="." unique_id=1365463217]
+position = Vector3(0, 3.18, 4.36)
+rotation_degrees = Vector3(-15, 0, 0)
+current = true
+fov = 68.0
+
+[node name="LuzGeral" type="DirectionalLight3D" parent="." unique_id=583251049]
+transform = Transform3D(0.9393727, 0.25986257, -0.22371937, 0, 0.65243745, 0.7578426, 0.3428978, -0.71189666, 0.61288196, 0, 0, 0)
+light_color = Color(0.82, 0.79, 1, 1)
+light_energy = 0.72
+shadow_enabled = true
+
+[node name="Lareira" parent="." unique_id=59087878 instance=ExtResource("lareira")]
+transform = Transform3D(0.9994677, 0.032625567, 0, -0.032625567, 0.9994677, 0, 0, 0, 1, 3.4847982, 0.008922577, -3.9033146)
+
+[node name="Balcao" parent="." unique_id=1636506220 instance=ExtResource("balcao")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4930253, 0, -2.7)
+
+[node name="MesaDuelo" parent="." unique_id=2111182468 instance=ExtResource("mesa_duelo")]
+position = Vector3(0, 0, 0.65)
+scale = Vector3(1.35, 1, 1.35)
+
+[node name="MesaLateral" parent="." unique_id=814693554 instance=ExtResource("mesa_lateral")]
+transform = Transform3D(-0.9999552, 0, -0.009468263, 0, 1, 0, 0.009468263, 0, -0.9999552, -0.44554067, -0.57805204, 3.011973)
+
+[node name="MesaDireita" parent="." unique_id=767047819 instance=ExtResource("mesa_lateral")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, 1.5)
+
+[node name="ArandelaEsquerda" parent="." unique_id=508831773 instance=ExtResource("arandela")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.65, 2.25, -3.98)
+
+[node name="ArandelaDireita" parent="." unique_id=1122195974 instance=ExtResource("arandela")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.65, 2.25, -3.98)
+
+[node name="LanternaMesa" parent="." unique_id=133603838 instance=ExtResource("lanterna")]
+position = Vector3(-0.49, 0.99, 0.55)
+
+[node name="LanternaBalcao" parent="." unique_id=583838182 instance=ExtResource("lanterna")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2130253, 1.3, -2.7)
+
+[node name="Alquimista" parent="." unique_id=1569454304 instance=ExtResource("alquimista_01")]
+transform = Transform3D(-0.9999552, 0, -0.009468263, 0, 1, 0, 0.009468263, 0, -0.9999552, -0.52436423, -0.57805204, 4.192772)
+
+[node name="Taverneiro" parent="." unique_id=2041798787 instance=ExtResource("taverneiro_01")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9072232, 0, -3.52)
+
+[node name="BebidasDoBalcao" parent="Balcao" instance=ExtResource("bebidas_balcao")]
+
+[node name="Teto" type="Node3D" parent="." unique_id=1513031041]
+
+[node name="Forro" type="MeshInstance3D" parent="Teto"]
+position = Vector3(0, 3.91, 0)
+scale = Vector3(11.25, 0.22, 9.25)
+cast_shadow = 0
+material_override = SubResource("dark")
+mesh = SubResource("box")
+
+[node name="Viga_0" type="MeshInstance3D" parent="Teto"]
+position = Vector3(0, 3.67, -3.42)
+scale = Vector3(11, 0.26, 0.24)
+cast_shadow = 0
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="Viga_1" type="MeshInstance3D" parent="Teto"]
+position = Vector3(0, 3.67, -1.71)
+scale = Vector3(11, 0.26, 0.24)
+cast_shadow = 0
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="Viga_2" type="MeshInstance3D" parent="Teto"]
+position = Vector3(0, 3.67, 0)
+scale = Vector3(11, 0.26, 0.24)
+cast_shadow = 0
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="Viga_3" type="MeshInstance3D" parent="Teto"]
+position = Vector3(0, 3.67, 1.71)
+scale = Vector3(11, 0.26, 0.24)
+cast_shadow = 0
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="Viga_4" type="MeshInstance3D" parent="Teto"]
+position = Vector3(0, 3.67, 3.42)
+scale = Vector3(11, 0.26, 0.24)
+cast_shadow = 0
+material_override = SubResource("oak")
+mesh = SubResource("box")

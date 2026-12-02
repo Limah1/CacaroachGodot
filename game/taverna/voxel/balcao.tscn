@@ -1,0 +1,256 @@
+[gd_scene format=3]
+
+
+[sub_resource type="StandardMaterial3D" id="dark"]
+albedo_color = Color(0.188, 0.114, 0.106, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="edge"]
+albedo_color = Color(0.631, 0.408, 0.243, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="oak"]
+albedo_color = Color(0.376, 0.208, 0.137, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="gold"]
+albedo_color = Color(0.749, 0.545, 0.263, 1)
+roughness = 0.89
+
+[sub_resource type="BoxMesh" id="box"]
+
+[node name="Balcao" type="Node3D"]
+
+[node name="Corpo" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.61, 0)
+scale = Vector3(3.65, 1.13, 0.77)
+mesh = SubResource("box")
+material_override = SubResource("dark")
+
+[node name="Tabua_0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.71, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Tabua_1" type="MeshInstance3D" parent="."]
+position = Vector3(-1.53, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_2" type="MeshInstance3D" parent="."]
+position = Vector3(-1.3499999999999999, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_3" type="MeshInstance3D" parent="."]
+position = Vector3(-1.17, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_4" type="MeshInstance3D" parent="."]
+position = Vector3(-0.99, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Tabua_5" type="MeshInstance3D" parent="."]
+position = Vector3(-0.8099999999999999, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_6" type="MeshInstance3D" parent="."]
+position = Vector3(-0.63, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_7" type="MeshInstance3D" parent="."]
+position = Vector3(-0.44999999999999996, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_8" type="MeshInstance3D" parent="."]
+position = Vector3(-0.27, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Tabua_9" type="MeshInstance3D" parent="."]
+position = Vector3(-0.09, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_10" type="MeshInstance3D" parent="."]
+position = Vector3(0.09, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_11" type="MeshInstance3D" parent="."]
+position = Vector3(0.27, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_12" type="MeshInstance3D" parent="."]
+position = Vector3(0.44999999999999996, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Tabua_13" type="MeshInstance3D" parent="."]
+position = Vector3(0.63, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_14" type="MeshInstance3D" parent="."]
+position = Vector3(0.8099999999999999, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_15" type="MeshInstance3D" parent="."]
+position = Vector3(0.99, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_16" type="MeshInstance3D" parent="."]
+position = Vector3(1.17, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Tabua_17" type="MeshInstance3D" parent="."]
+position = Vector3(1.3499999999999999, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_18" type="MeshInstance3D" parent="."]
+position = Vector3(1.53, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tabua_19" type="MeshInstance3D" parent="."]
+position = Vector3(1.71, 0.61, 0.4)
+scale = Vector3(0.173, 1.06, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tampo_0" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.22, -0.41)
+scale = Vector3(3.9, 0.15, 0.2)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Tampo_1" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.22, -0.205)
+scale = Vector3(3.9, 0.15, 0.2)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tampo_2" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.22, 0)
+scale = Vector3(3.9, 0.15, 0.2)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Tampo_3" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.22, 0.205)
+scale = Vector3(3.9, 0.15, 0.2)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Tampo_4" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.22, 0.41)
+scale = Vector3(3.9, 0.15, 0.2)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Travessa_0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.68, 0.6, 0.48)
+scale = Vector3(0.11, 1.07, 0.12)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Rebite_0_0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.68, 0.27, 0.55)
+scale = Vector3(0.045, 0.045, 0.025)
+mesh = SubResource("box")
+material_override = SubResource("gold")
+
+[node name="Rebite_0_1" type="MeshInstance3D" parent="."]
+position = Vector3(-1.68, 0.5700000000000001, 0.55)
+scale = Vector3(0.045, 0.045, 0.025)
+mesh = SubResource("box")
+material_override = SubResource("gold")
+
+[node name="Rebite_0_2" type="MeshInstance3D" parent="."]
+position = Vector3(-1.68, 0.87, 0.55)
+scale = Vector3(0.045, 0.045, 0.025)
+mesh = SubResource("box")
+material_override = SubResource("gold")
+
+[node name="Travessa_1" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.6, 0.48)
+scale = Vector3(0.11, 1.07, 0.12)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Rebite_1_0" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.27, 0.55)
+scale = Vector3(0.045, 0.045, 0.025)
+mesh = SubResource("box")
+material_override = SubResource("gold")
+
+[node name="Rebite_1_1" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.5700000000000001, 0.55)
+scale = Vector3(0.045, 0.045, 0.025)
+mesh = SubResource("box")
+material_override = SubResource("gold")
+
+[node name="Rebite_1_2" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.87, 0.55)
+scale = Vector3(0.045, 0.045, 0.025)
+mesh = SubResource("box")
+material_override = SubResource("gold")
+
+[node name="Travessa_2" type="MeshInstance3D" parent="."]
+position = Vector3(1.68, 0.6, 0.48)
+scale = Vector3(0.11, 1.07, 0.12)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Rebite_2_0" type="MeshInstance3D" parent="."]
+position = Vector3(1.68, 0.27, 0.55)
+scale = Vector3(0.045, 0.045, 0.025)
+mesh = SubResource("box")
+material_override = SubResource("gold")
+
+[node name="Rebite_2_1" type="MeshInstance3D" parent="."]
+position = Vector3(1.68, 0.5700000000000001, 0.55)
+scale = Vector3(0.045, 0.045, 0.025)
+mesh = SubResource("box")
+material_override = SubResource("gold")
+
+[node name="Rebite_2_2" type="MeshInstance3D" parent="."]
+position = Vector3(1.68, 0.87, 0.55)
+scale = Vector3(0.045, 0.045, 0.025)
+mesh = SubResource("box")
+material_override = SubResource("gold")
+
+[node name="Rodape" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.12, 0.48)
+scale = Vector3(3.8, 0.15, 0.16)
+mesh = SubResource("box")
+material_override = SubResource("dark")

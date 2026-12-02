@@ -1,0 +1,214 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://game/mansao/arsenal/arsenal.gd" id="1"]
+[ext_resource type="Resource" path="res://game/mansao/arsenal/economia.tres" id="2"]
+
+[sub_resource type="SystemFont" id="Fonte"]
+font_names = PackedStringArray("Barlow", "Segoe UI")
+
+[sub_resource type="Theme" id="Tema"]
+default_font = SubResource("Fonte")
+default_font_size = 16
+Label/colors/font_color = Color(0.953, 0.925, 0.851, 1)
+
+[sub_resource type="StyleBoxFlat" id="Moldura"]
+content_margin_left = 23.0
+content_margin_top = 16.0
+content_margin_right = 23.0
+content_margin_bottom = 16.0
+bg_color = Color(0.078, 0.145, 0.161, 1)
+border_width_left = 1
+border_width_top = 2
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.52, 0.45, 0.32, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_left = 5
+corner_radius_bottom_right = 5
+
+[node name="Arsenal" type="CanvasLayer"]
+process_mode = 3
+layer = 10
+script = ExtResource("1")
+economia = ExtResource("2")
+
+[node name="Tela" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme = SubResource("Tema")
+
+[node name="HUD" type="Control" parent="Tela"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Carteira" type="VBoxContainer" parent="Tela/HUD"]
+layout_mode = 1
+offset_left = 24.0
+offset_top = 18.0
+mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="Moedas" type="Label" parent="Tela/HUD/Carteira"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+
+[node name="Portal" type="Label" parent="Tela/HUD/Carteira"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+
+[node name="Aviso" type="Label" parent="Tela/HUD/Carteira"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.78, 0.55, 1)
+
+[node name="Mira" type="Label" parent="Tela/HUD"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -17.0
+offset_top = -17.0
+offset_right = 17.0
+offset_bottom = 17.0
+theme_override_font_sizes/font_size = 22
+text = "·"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Interacao" type="Label" parent="Tela/HUD"]
+layout_mode = 1
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_right = 200.0
+offset_top = 26.0
+offset_bottom = 64.0
+text = "[ E ]    Abrir bancada"
+horizontal_alignment = 1
+visible = false
+
+[node name="Controles" type="Label" parent="Tela/HUD"]
+layout_mode = 1
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 24.0
+offset_top = -79.0
+offset_bottom = -17.0
+vertical_alignment = 2
+theme_override_font_sizes/font_size = 15
+
+[node name="Armas" type="Label" parent="Tela/HUD"]
+layout_mode = 1
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -312.0
+offset_right = -24.0
+offset_top = -84.0
+offset_bottom = -17.0
+horizontal_alignment = 2
+vertical_alignment = 2
+theme_override_font_sizes/font_size = 18
+
+[node name="Modal" type="ColorRect" parent="Tela"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.025, 0.044, 0.047, 0.84)
+
+[node name="Moldura" type="PanelContainer" parent="Tela/Modal"]
+layout_mode = 1
+anchor_left = 0.055
+anchor_right = 0.945
+anchor_top = 0.065
+anchor_bottom = 0.935
+theme_override_styles/panel = SubResource("Moldura")
+
+[node name="Coluna" type="VBoxContainer" parent="Tela/Modal/Moldura"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Cabecalho" type="HBoxContainer" parent="Tela/Modal/Moldura/Coluna"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Titulo" type="Label" parent="Tela/Modal/Moldura/Coluna/Cabecalho"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 35
+text = "Bancada do arsenal"
+
+[node name="Saldo" type="Label" parent="Tela/Modal/Moldura/Coluna/Cabecalho"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.91, 0.71, 0.43, 1)
+theme_override_font_sizes/font_size = 22
+
+[node name="Fechar" type="Button" parent="Tela/Modal/Moldura/Coluna/Cabecalho"]
+layout_mode = 2
+size_flags_vertical = 4
+text = "Voltar à caça"
+
+[node name="Linha" type="HSeparator" parent="Tela/Modal/Moldura/Coluna"]
+layout_mode = 2
+
+[node name="Corpo" type="HBoxContainer" parent="Tela/Modal/Moldura/Coluna"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 24
+
+[node name="Habilidades" type="VBoxContainer" parent="Tela/Modal/Moldura/Coluna/Corpo"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.9
+theme_override_constants/separation = 8
+
+[node name="Titulo" type="Label" parent="Tela/Modal/Moldura/Coluna/Corpo/Habilidades"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Árvore de habilidades"
+
+[node name="Ramos" type="HBoxContainer" parent="Tela/Modal/Moldura/Coluna/Corpo/Habilidades"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Scroll" type="ScrollContainer" parent="Tela/Modal/Moldura/Coluna/Corpo/Habilidades"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+follow_focus = true
+
+[node name="Lista" type="VBoxContainer" parent="Tela/Modal/Moldura/Coluna/Corpo/Habilidades/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 7
+
+[node name="Divisor" type="VSeparator" parent="Tela/Modal/Moldura/Coluna/Corpo"]
+layout_mode = 2
+
+[node name="Equipamento" type="VBoxContainer" parent="Tela/Modal/Moldura/Coluna/Corpo"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="Titulo" type="Label" parent="Tela/Modal/Moldura/Coluna/Corpo/Equipamento"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Equipamento"
+
+[node name="Feedback" type="Label" parent="Tela/Modal/Moldura/Coluna"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62, 0.87, 0.73, 1)
+text_overrun_behavior = 3

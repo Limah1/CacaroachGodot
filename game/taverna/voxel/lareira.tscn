@@ -1,0 +1,436 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/taverna/voxel/lareira.gd" id="animacao"]
+
+[sub_resource type="StandardMaterial3D" id="stone"]
+albedo_color = Color(0.392, 0.380, 0.420, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="stone2"]
+albedo_color = Color(0.471, 0.447, 0.478, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="stone3"]
+albedo_color = Color(0.314, 0.302, 0.341, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="coal"]
+albedo_color = Color(0.129, 0.094, 0.133, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="sun"]
+albedo_color = Color(1.000, 0.800, 0.400, 1)
+roughness = 0.89
+emission_enabled = true
+emission = Color(1.000, 0.800, 0.400, 1)
+emission_energy_multiplier = 0.85
+
+[sub_resource type="StandardMaterial3D" id="fire"]
+albedo_color = Color(1.000, 0.392, 0.106, 1)
+roughness = 0.89
+emission_enabled = true
+emission = Color(1.000, 0.392, 0.106, 1)
+emission_energy_multiplier = 0.85
+
+[sub_resource type="BoxMesh" id="box"]
+
+[sub_resource type="CylinderMesh" id="chama"]
+top_radius = 0.03
+bottom_radius = 0.61
+height = 1.0
+radial_segments = 4
+rings = 0
+
+[sub_resource type="StandardMaterial3D" id="material_faisca"]
+transparency = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+
+[sub_resource type="BoxMesh" id="faisca"]
+material = SubResource("material_faisca")
+size = Vector3(0.024, 0.039, 0.024)
+
+[sub_resource type="Gradient" id="brasa_degrade"]
+offsets = PackedFloat32Array(0, 0.55, 1)
+colors = PackedColorArray(1, 0.82, 0.38, 1, 1, 0.37, 0.08, 0.9, 0.72, 0.12, 0.02, 0)
+
+[node name="Lareira" type="Node3D"]
+script = ExtResource("animacao")
+
+[node name="Pedra_0_0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.085, 0.15, -0.14843051901087165)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_0_1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.775, 0.15, -0.16456247641239316)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_0_6" type="MeshInstance3D" parent="."]
+position = Vector3(0.775, 0.15, -0.17054577524773776)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_0_7" type="MeshInstance3D" parent="."]
+position = Vector3(1.085, 0.15, -0.1227578195510432)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_1_0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.085, 0.42000000000000004, -0.13944345310330392)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_1_1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.775, 0.42000000000000004, -0.12013575487304479)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_1_6" type="MeshInstance3D" parent="."]
+position = Vector3(0.775, 0.42000000000000004, -0.13634468724019824)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_1_7" type="MeshInstance3D" parent="."]
+position = Vector3(1.085, 0.42000000000000004, -0.16698161458130925)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_2_0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.085, 0.6900000000000001, -0.1633646629191935)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_2_1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.775, 0.6900000000000001, -0.15135496946517377)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_2_6" type="MeshInstance3D" parent="."]
+position = Vector3(0.775, 0.6900000000000001, -0.1653320740070194)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_2_7" type="MeshInstance3D" parent="."]
+position = Vector3(1.085, 0.6900000000000001, -0.1184530322207138)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone3")
+
+[node name="Pedra_3_0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.085, 0.9600000000000001, -0.1190792841091752)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_3_1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.775, 0.9600000000000001, -0.1225228888960555)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone3")
+
+[node name="Pedra_3_6" type="MeshInstance3D" parent="."]
+position = Vector3(0.775, 0.9600000000000001, -0.12348444082774221)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_3_7" type="MeshInstance3D" parent="."]
+position = Vector3(1.085, 0.9600000000000001, -0.13585380846168846)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_4_0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.085, 1.23, -0.12604679314419626)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_4_1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.775, 1.23, -0.1318808805057779)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone3")
+
+[node name="Pedra_4_6" type="MeshInstance3D" parent="."]
+position = Vector3(0.775, 1.23, -0.16427646192722023)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone3")
+
+[node name="Pedra_4_7" type="MeshInstance3D" parent="."]
+position = Vector3(1.085, 1.23, -0.16193123105447738)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone3")
+
+[node name="Pedra_5_0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.085, 1.5, -0.16267991356551648)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone3")
+
+[node name="Pedra_5_1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.775, 1.5, -0.1576440665172413)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_5_2" type="MeshInstance3D" parent="."]
+position = Vector3(-0.46499999999999997, 1.5, -0.12862238672561943)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_5_3" type="MeshInstance3D" parent="."]
+position = Vector3(-0.155, 1.5, -0.15359579575713722)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_5_4" type="MeshInstance3D" parent="."]
+position = Vector3(0.155, 1.5, -0.17284852223470806)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_5_5" type="MeshInstance3D" parent="."]
+position = Vector3(0.46499999999999997, 1.5, -0.13716148028615863)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone3")
+
+[node name="Pedra_5_6" type="MeshInstance3D" parent="."]
+position = Vector3(0.775, 1.5, -0.18294244608841836)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_5_7" type="MeshInstance3D" parent="."]
+position = Vector3(1.085, 1.5, -0.11514386258553713)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_6_0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.085, 1.77, -0.15050855558365583)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone3")
+
+[node name="Pedra_6_1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.775, 1.77, -0.12920122255105523)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_6_2" type="MeshInstance3D" parent="."]
+position = Vector3(-0.46499999999999997, 1.77, -0.17535425857640802)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_6_3" type="MeshInstance3D" parent="."]
+position = Vector3(-0.155, 1.77, -0.14460531206335872)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_6_4" type="MeshInstance3D" parent="."]
+position = Vector3(0.155, 1.77, -0.13245591586455702)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_6_5" type="MeshInstance3D" parent="."]
+position = Vector3(0.46499999999999997, 1.77, -0.13936061768326907)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone3")
+
+[node name="Pedra_6_6" type="MeshInstance3D" parent="."]
+position = Vector3(0.775, 1.77, -0.15998923669569193)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_6_7" type="MeshInstance3D" parent="."]
+position = Vector3(1.085, 1.77, -0.14321620147209613)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_7_0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.085, 2.04, -0.16920537739992142)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_7_1" type="MeshInstance3D" parent="."]
+position = Vector3(-0.775, 2.04, -0.1686013699369505)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_7_2" type="MeshInstance3D" parent="."]
+position = Vector3(-0.46499999999999997, 2.04, -0.1294339931476861)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_7_3" type="MeshInstance3D" parent="."]
+position = Vector3(-0.155, 2.04, -0.16801642110105602)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_7_4" type="MeshInstance3D" parent="."]
+position = Vector3(0.155, 2.04, -0.13399449283257125)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_7_5" type="MeshInstance3D" parent="."]
+position = Vector3(0.46499999999999997, 2.04, -0.1349097196990624)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Pedra_7_6" type="MeshInstance3D" parent="."]
+position = Vector3(0.775, 2.04, -0.14529674707911908)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Pedra_7_7" type="MeshInstance3D" parent="."]
+position = Vector3(1.085, 2.04, -0.16757235049735755)
+scale = Vector3(0.298, 0.25, 0.58)
+mesh = SubResource("box")
+material_override = SubResource("stone")
+
+[node name="Fundo" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.82, -0.36)
+scale = Vector3(1.35, 1.6, 0.18)
+mesh = SubResource("box")
+material_override = SubResource("coal")
+
+[node name="Base" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.08, 0.22)
+scale = Vector3(2.7, 0.16, 1.05)
+mesh = SubResource("box")
+material_override = SubResource("stone3")
+
+[node name="Cornija" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.47, 0.08)
+scale = Vector3(2.68, 0.17, 0.82)
+mesh = SubResource("box")
+material_override = SubResource("stone2")
+
+[node name="Lenha_0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.04, 0.214, 0.22)
+rotation = Vector3(0, 0.24, 0.025)
+scale = Vector3(1.12, 0.12, 0.165)
+mesh = SubResource("box")
+material_override = SubResource("coal")
+
+[node name="Lenha_1" type="MeshInstance3D" parent="."]
+position = Vector3(0.01, 0.211, 0.43)
+rotation = Vector3(0, -0.2, -0.015)
+scale = Vector3(1.13, 0.11, 0.15)
+mesh = SubResource("box")
+material_override = SubResource("coal")
+
+[node name="Chamas" type="Node3D" parent="."]
+position = Vector3(0, 0.21, 0)
+
+[node name="Chama_0" type="MeshInstance3D" parent="Chamas"]
+position = Vector3(-0.48, 0.155, 0.31)
+scale = Vector3(0.14, 0.31, 0.18)
+mesh = SubResource("chama")
+material_override = SubResource("fire")
+
+[node name="Chama_1" type="MeshInstance3D" parent="Chamas"]
+position = Vector3(-0.36, 0.225, 0.38)
+scale = Vector3(0.155, 0.45, 0.16)
+mesh = SubResource("chama")
+material_override = SubResource("sun")
+
+[node name="Chama_2" type="MeshInstance3D" parent="Chamas"]
+position = Vector3(-0.24, 0.29, 0.22)
+scale = Vector3(0.16, 0.58, 0.20)
+mesh = SubResource("chama")
+material_override = SubResource("fire")
+
+[node name="Chama_3" type="MeshInstance3D" parent="Chamas"]
+position = Vector3(-0.12, 0.33, 0.35)
+scale = Vector3(0.17, 0.66, 0.19)
+mesh = SubResource("chama")
+material_override = SubResource("sun")
+
+[node name="Chama_4" type="MeshInstance3D" parent="Chamas"]
+position = Vector3(0, 0.38, 0.27)
+scale = Vector3(0.19, 0.76, 0.21)
+mesh = SubResource("chama")
+material_override = SubResource("fire")
+
+[node name="Chama_5" type="MeshInstance3D" parent="Chamas"]
+position = Vector3(0.12, 0.32, 0.36)
+scale = Vector3(0.17, 0.64, 0.18)
+mesh = SubResource("chama")
+material_override = SubResource("sun")
+
+[node name="Chama_6" type="MeshInstance3D" parent="Chamas"]
+position = Vector3(0.24, 0.285, 0.21)
+scale = Vector3(0.16, 0.57, 0.20)
+mesh = SubResource("chama")
+material_override = SubResource("fire")
+
+[node name="Chama_7" type="MeshInstance3D" parent="Chamas"]
+position = Vector3(0.36, 0.205, 0.39)
+scale = Vector3(0.15, 0.41, 0.16)
+mesh = SubResource("chama")
+material_override = SubResource("sun")
+
+[node name="Chama_8" type="MeshInstance3D" parent="Chamas"]
+position = Vector3(0.48, 0.15, 0.29)
+scale = Vector3(0.14, 0.30, 0.18)
+mesh = SubResource("chama")
+material_override = SubResource("fire")
+
+[node name="Faiscas" type="CPUParticles3D" parent="."]
+position = Vector3(0, 0.39, 0.32)
+cast_shadow = 0
+amount = 18
+lifetime = 0.94
+preprocess = 0.94
+randomness = 0.27
+mesh = SubResource("faisca")
+emission_shape = 3
+emission_box_extents = Vector3(0.42, 0.07, 0.11)
+direction = Vector3(0, 1, 0)
+spread = 15.0
+gravity = Vector3(0, 0.16, 0)
+initial_velocity_min = 0.5
+initial_velocity_max = 0.85
+scale_amount_min = 0.55
+scale_amount_max = 1.3
+color_ramp = SubResource("brasa_degrade")
+
+[node name="LuzDoFogo" type="OmniLight3D" parent="."]
+position = Vector3(0, 0.7, 0.75)
+light_color = Color(1, 0.44, 0.18, 1)
+light_energy = 2.2
+omni_range = 5

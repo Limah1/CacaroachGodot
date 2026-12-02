@@ -1,0 +1,186 @@
+[gd_scene format=3]
+
+
+[sub_resource type="StandardMaterial3D" id="dark"]
+albedo_color = Color(0.188, 0.114, 0.106, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="iron"]
+albedo_color = Color(0.220, 0.200, 0.235, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="red"]
+albedo_color = Color(0.451, 0.224, 0.208, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="edge"]
+albedo_color = Color(0.631, 0.408, 0.243, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="gold"]
+albedo_color = Color(0.749, 0.545, 0.263, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="coal"]
+albedo_color = Color(0.129, 0.094, 0.133, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="shirt"]
+albedo_color = Color(0.769, 0.627, 0.475, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="oak"]
+albedo_color = Color(0.376, 0.208, 0.137, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="white"]
+albedo_color = Color(0.925, 0.882, 0.737, 1)
+roughness = 0.89
+
+[sub_resource type="BoxMesh" id="box"]
+
+[node name="Taverneiro2" type="Node3D"]
+
+[node name="Bota_0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.23, 0.11, 0.09)
+scale = Vector3(0.29, 0.22, 0.46)
+mesh = SubResource("box")
+material_override = SubResource("dark")
+
+[node name="Perna_0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.23, 0.36, 0)
+scale = Vector3(0.24, 0.38, 0.27)
+mesh = SubResource("box")
+material_override = SubResource("iron")
+
+[node name="Braco_0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.5449999999999999, 0.99, 0.01)
+scale = Vector3(0.23, 0.49, 0.31)
+mesh = SubResource("box")
+material_override = SubResource("red")
+
+[node name="Punho_0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.5449999999999999, 0.72, 0.09)
+scale = Vector3(0.19, 0.19, 0.23)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Bota_1" type="MeshInstance3D" parent="."]
+position = Vector3(0.23, 0.11, 0.09)
+scale = Vector3(0.29, 0.22, 0.46)
+mesh = SubResource("box")
+material_override = SubResource("dark")
+
+[node name="Perna_1" type="MeshInstance3D" parent="."]
+position = Vector3(0.23, 0.36, 0)
+scale = Vector3(0.24, 0.38, 0.27)
+mesh = SubResource("box")
+material_override = SubResource("iron")
+
+[node name="Braco_1" type="MeshInstance3D" parent="."]
+position = Vector3(0.5449999999999999, 0.99, 0.01)
+scale = Vector3(0.23, 0.49, 0.31)
+mesh = SubResource("box")
+material_override = SubResource("red")
+
+[node name="Punho_1" type="MeshInstance3D" parent="."]
+position = Vector3(0.5449999999999999, 0.72, 0.09)
+scale = Vector3(0.19, 0.19, 0.23)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Tronco" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.97, 0)
+scale = Vector3(0.83, 0.65, 0.43)
+mesh = SubResource("box")
+material_override = SubResource("red")
+
+[node name="Saia" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.56, 0)
+scale = Vector3(0.9299999999999999, 0.31, 0.48)
+mesh = SubResource("box")
+material_override = SubResource("red")
+
+[node name="Cinto" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.76, 0.02)
+scale = Vector3(0.9299999999999999, 0.11, 0.49)
+mesh = SubResource("box")
+material_override = SubResource("dark")
+
+[node name="Fivela" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.76, 0.282)
+scale = Vector3(0.14, 0.1, 0.05)
+mesh = SubResource("box")
+material_override = SubResource("gold")
+
+[node name="Cabeca" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.53, 0)
+scale = Vector3(0.46, 0.45, 0.4)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Nariz" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.49, 0.237)
+scale = Vector3(0.115, 0.12, 0.12)
+mesh = SubResource("box")
+material_override = SubResource("edge")
+
+[node name="Olho_0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.125, 1.57, 0.213)
+scale = Vector3(0.062, 0.043, 0.025)
+mesh = SubResource("box")
+material_override = SubResource("coal")
+
+[node name="Sobrancelha_0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.125, 1.635, 0.215)
+scale = Vector3(0.122, 0.035, 0.04)
+mesh = SubResource("box")
+material_override = SubResource("dark")
+
+[node name="Olho_1" type="MeshInstance3D" parent="."]
+position = Vector3(0.125, 1.57, 0.213)
+scale = Vector3(0.062, 0.043, 0.025)
+mesh = SubResource("box")
+material_override = SubResource("coal")
+
+[node name="Sobrancelha_1" type="MeshInstance3D" parent="."]
+position = Vector3(0.125, 1.635, 0.215)
+scale = Vector3(0.122, 0.035, 0.04)
+mesh = SubResource("box")
+material_override = SubResource("dark")
+
+[node name="Avental" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.92, 0.238)
+scale = Vector3(0.43, 0.66, 0.065)
+mesh = SubResource("box")
+material_override = SubResource("shirt")
+
+[node name="Bolso" type="MeshInstance3D" parent="."]
+position = Vector3(0.09, 0.74, 0.281)
+scale = Vector3(0.19, 0.15, 0.045)
+mesh = SubResource("box")
+material_override = SubResource("oak")
+
+[node name="Cabelo" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.747, -0.04)
+scale = Vector3(0.49, 0.13, 0.44)
+mesh = SubResource("box")
+material_override = SubResource("dark")
+
+[node name="Barba" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.36, 0.2)
+scale = Vector3(0.37, 0.16, 0.15)
+mesh = SubResource("box")
+material_override = SubResource("dark")
+
+[node name="Bigode" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.43, 0.295)
+scale = Vector3(0.35, 0.06, 0.075)
+mesh = SubResource("box")
+material_override = SubResource("dark")
+
+[node name="Pano" type="MeshInstance3D" parent="."]
+position = Vector3(-0.39, 0.68, 0.28)
+scale = Vector3(0.17, 0.25, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("white")

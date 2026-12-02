@@ -1,0 +1,2203 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="Carvalho"]
+albedo_color = Color(0.572549, 0.345098, 0.188235, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="Borda"]
+albedo_color = Color(0.705882, 0.478431, 0.27451, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="MadeiraEscura"]
+albedo_color = Color(0.298039, 0.188235, 0.168627, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="Tampa"]
+albedo_color = Color(0.658824, 0.427451, 0.247059, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="Ferro"]
+albedo_color = Color(0.294118, 0.266667, 0.294118, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="Latao"]
+albedo_color = Color(0.776471, 0.552941, 0.266667, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="VidroVerde"]
+albedo_color = Color(0.278431, 0.447059, 0.376471, 1)
+roughness = 0.45
+
+[sub_resource type="StandardMaterial3D" id="VidroAmbar"]
+albedo_color = Color(0.639216, 0.364706, 0.160784, 1)
+roughness = 0.45
+
+[sub_resource type="StandardMaterial3D" id="VidroVinho"]
+albedo_color = Color(0.47451, 0.266667, 0.32549, 1)
+roughness = 0.45
+
+[sub_resource type="StandardMaterial3D" id="VidroAzul"]
+albedo_color = Color(0.345098, 0.470588, 0.517647, 1)
+roughness = 0.45
+
+[sub_resource type="StandardMaterial3D" id="ReflexoVerde"]
+albedo_color = Color(0.466667, 0.568627, 0.478431, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="ReflexoAmbar"]
+albedo_color = Color(0.823529, 0.556863, 0.313725, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="ReflexoVinho"]
+albedo_color = Color(0.654902, 0.462745, 0.470588, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="ReflexoAzul"]
+albedo_color = Color(0.54902, 0.686275, 0.658824, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="Papel"]
+albedo_color = Color(0.913725, 0.764706, 0.592157, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="Rolha"]
+albedo_color = Color(0.686275, 0.454902, 0.290196, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="Espuma"]
+albedo_color = Color(1, 0.882353, 0.647059, 1)
+roughness = 0.87
+
+[sub_resource type="StandardMaterial3D" id="Agua"]
+albedo_color = Color(0.34, 0.66, 0.76, 1)
+roughness = 0.36
+
+[sub_resource type="BoxMesh" id="Bloco"]
+size = Vector3(1, 1, 1)
+
+[sub_resource type="CylinderMesh" id="BaseBarril"]
+top_radius = 0.31
+bottom_radius = 0.256
+height = 0.22
+radial_segments = 10
+rings = 0
+
+[sub_resource type="CylinderMesh" id="MeioBarril"]
+top_radius = 0.31
+bottom_radius = 0.31
+height = 0.2
+radial_segments = 10
+rings = 0
+
+[sub_resource type="CylinderMesh" id="TopoBarril"]
+top_radius = 0.256
+bottom_radius = 0.31
+height = 0.22
+radial_segments = 10
+rings = 0
+
+[sub_resource type="CylinderMesh" id="AroBarril"]
+top_radius = 0.323
+bottom_radius = 0.323
+height = 0.045
+radial_segments = 10
+rings = 0
+
+[sub_resource type="CylinderMesh" id="AroExtremo"]
+top_radius = 0.269
+bottom_radius = 0.269
+height = 0.037
+radial_segments = 10
+rings = 0
+
+[sub_resource type="CylinderMesh" id="DiscoBarril"]
+top_radius = 0.246
+bottom_radius = 0.246
+height = 0.018
+radial_segments = 10
+rings = 0
+
+[node name="BebidasDoBalcao" type="Node3D"]
+
+[node name="BarrilComTorneira" type="Node3D" parent="."]
+position = Vector3(-1.32, 1.625, -0.33)
+rotation = Vector3(1.570796, 0, 0)
+scale = Vector3(1, 1, 1)
+
+[node name="Base" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.11, 0)
+material_override = SubResource("Carvalho")
+mesh = SubResource("BaseBarril")
+
+[node name="Corpo" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.32, 0)
+material_override = SubResource("Carvalho")
+mesh = SubResource("MeioBarril")
+
+[node name="Topo" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.53, 0)
+material_override = SubResource("Carvalho")
+mesh = SubResource("TopoBarril")
+
+[node name="Emenda0" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0.173397, 0.32, 0.23866)
+rotation = Vector3(0, 0.628319, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda1" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0.280562, 0.32, 0.09116)
+rotation = Vector3(0, 1.256637, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda2" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0.280562, 0.32, -0.09116)
+rotation = Vector3(0, 1.884956, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda3" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0.173397, 0.32, -0.23866)
+rotation = Vector3(0, 2.513274, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda4" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.32, -0.295)
+rotation = Vector3(0, 3.141593, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda5" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(-0.173397, 0.32, -0.23866)
+rotation = Vector3(0, 3.769911, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda6" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(-0.280562, 0.32, -0.09116)
+rotation = Vector3(0, 4.39823, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda7" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(-0.280562, 0.32, 0.09116)
+rotation = Vector3(0, 5.026548, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda8" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(-0.173397, 0.32, 0.23866)
+rotation = Vector3(0, 5.654867, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda9" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.32, 0.295)
+rotation = Vector3(0, 6.283185, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="AroInferior" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.214, 0)
+material_override = SubResource("Ferro")
+mesh = SubResource("AroBarril")
+
+[node name="AroSuperior" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.425, 0)
+material_override = SubResource("Ferro")
+mesh = SubResource("AroBarril")
+
+[node name="AroDaBase" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.027, 0)
+material_override = SubResource("Ferro")
+mesh = SubResource("AroExtremo")
+
+[node name="AroDaTampa" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.617, 0)
+material_override = SubResource("Ferro")
+mesh = SubResource("AroExtremo")
+
+[node name="Tampa" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.645, 0)
+material_override = SubResource("Tampa")
+mesh = SubResource("DiscoBarril")
+
+[node name="JuntaDaTampa0" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.65, -0.107)
+scale = Vector3(0.39, 0.013, 0.013)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="JuntaDaTampa1" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.65, 0)
+scale = Vector3(0.45, 0.013, 0.013)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="JuntaDaTampa2" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.65, 0.107)
+scale = Vector3(0.39, 0.013, 0.013)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="PlacaDaCerveja" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.663, -0.09)
+scale = Vector3(0.21, 0.022, 0.104)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="MarcaDaCerveja" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.68, -0.09)
+scale = Vector3(0.085, 0.02, 0.031)
+material_override = SubResource("Carvalho")
+mesh = SubResource("Bloco")
+
+[node name="BaseDaTorneira" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.68, 0.105)
+scale = Vector3(0.092, 0.05, 0.082)
+material_override = SubResource("Ferro")
+mesh = SubResource("Bloco")
+
+[node name="Torneira" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.756, 0.105)
+scale = Vector3(0.06, 0.14, 0.058)
+material_override = SubResource("Latao")
+mesh = SubResource("Bloco")
+
+[node name="Bico" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.813, 0.141)
+scale = Vector3(0.064, 0.062, 0.085)
+material_override = SubResource("Latao")
+mesh = SubResource("Bloco")
+
+[node name="Alavanca" type="MeshInstance3D" parent="BarrilComTorneira"]
+position = Vector3(0, 0.775, 0.027)
+scale = Vector3(0.037, 0.038, 0.138)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="SuporteDoBarril0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.545, 1.352, -0.02)
+scale = Vector3(0.09, 0.113, 0.5)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="SuporteDoBarril1" type="MeshInstance3D" parent="."]
+position = Vector3(-1.095, 1.352, -0.02)
+scale = Vector3(0.09, 0.113, 0.5)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="BarrilDeReserva" type="Node3D" parent="."]
+position = Vector3(-2.21, 0.027, -0.42)
+scale = Vector3(1.32, 1.35, 1.32)
+
+[node name="Base" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0, 0.11, 0)
+material_override = SubResource("Carvalho")
+mesh = SubResource("BaseBarril")
+
+[node name="Corpo" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0, 0.32, 0)
+material_override = SubResource("Carvalho")
+mesh = SubResource("MeioBarril")
+
+[node name="Topo" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0, 0.53, 0)
+material_override = SubResource("Carvalho")
+mesh = SubResource("TopoBarril")
+
+[node name="Emenda0" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0.173397, 0.32, 0.23866)
+rotation = Vector3(0, 0.628319, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda1" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0.280562, 0.32, 0.09116)
+rotation = Vector3(0, 1.256637, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda2" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0.280562, 0.32, -0.09116)
+rotation = Vector3(0, 1.884956, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda3" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0.173397, 0.32, -0.23866)
+rotation = Vector3(0, 2.513274, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda4" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0, 0.32, -0.295)
+rotation = Vector3(0, 3.141593, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda5" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(-0.173397, 0.32, -0.23866)
+rotation = Vector3(0, 3.769911, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda6" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(-0.280562, 0.32, -0.09116)
+rotation = Vector3(0, 4.39823, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda7" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(-0.280562, 0.32, 0.09116)
+rotation = Vector3(0, 5.026548, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda8" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(-0.173397, 0.32, 0.23866)
+rotation = Vector3(0, 5.654867, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda9" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0, 0.32, 0.295)
+rotation = Vector3(0, 6.283185, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="AroInferior" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0, 0.214, 0)
+material_override = SubResource("Ferro")
+mesh = SubResource("AroBarril")
+
+[node name="AroSuperior" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0, 0.425, 0)
+material_override = SubResource("Ferro")
+mesh = SubResource("AroBarril")
+
+[node name="AroDaBase" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0, 0.027, 0)
+material_override = SubResource("Ferro")
+mesh = SubResource("AroExtremo")
+
+[node name="AroDaTampa" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0, 0.617, 0)
+material_override = SubResource("Ferro")
+mesh = SubResource("AroExtremo")
+
+[node name="Tampa" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0, 0.645, 0)
+material_override = SubResource("Tampa")
+mesh = SubResource("DiscoBarril")
+
+[node name="JuntaDaTampa0" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0, 0.65, -0.107)
+scale = Vector3(0.39, 0.013, 0.013)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="JuntaDaTampa1" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0, 0.65, 0)
+scale = Vector3(0.45, 0.013, 0.013)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="JuntaDaTampa2" type="MeshInstance3D" parent="BarrilDeReserva"]
+position = Vector3(0, 0.65, 0.107)
+scale = Vector3(0.39, 0.013, 0.013)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="BarrilPequeno" type="Node3D" parent="."]
+position = Vector3(-1.8, 0.027, 0.7)
+scale = Vector3(0.91, 1.06, 0.91)
+
+[node name="Base" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0, 0.11, 0)
+material_override = SubResource("Carvalho")
+mesh = SubResource("BaseBarril")
+
+[node name="Corpo" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0, 0.32, 0)
+material_override = SubResource("Carvalho")
+mesh = SubResource("MeioBarril")
+
+[node name="Topo" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0, 0.53, 0)
+material_override = SubResource("Carvalho")
+mesh = SubResource("TopoBarril")
+
+[node name="Emenda0" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0.173397, 0.32, 0.23866)
+rotation = Vector3(0, 0.628319, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda1" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0.280562, 0.32, 0.09116)
+rotation = Vector3(0, 1.256637, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda2" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0.280562, 0.32, -0.09116)
+rotation = Vector3(0, 1.884956, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda3" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0.173397, 0.32, -0.23866)
+rotation = Vector3(0, 2.513274, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda4" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0, 0.32, -0.295)
+rotation = Vector3(0, 3.141593, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda5" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(-0.173397, 0.32, -0.23866)
+rotation = Vector3(0, 3.769911, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda6" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(-0.280562, 0.32, -0.09116)
+rotation = Vector3(0, 4.39823, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda7" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(-0.280562, 0.32, 0.09116)
+rotation = Vector3(0, 5.026548, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda8" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(-0.173397, 0.32, 0.23866)
+rotation = Vector3(0, 5.654867, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Emenda9" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0, 0.32, 0.295)
+rotation = Vector3(0, 6.283185, 0)
+scale = Vector3(0.013, 0.22, 0.015)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="AroInferior" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0, 0.214, 0)
+material_override = SubResource("Ferro")
+mesh = SubResource("AroBarril")
+
+[node name="AroSuperior" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0, 0.425, 0)
+material_override = SubResource("Ferro")
+mesh = SubResource("AroBarril")
+
+[node name="AroDaBase" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0, 0.027, 0)
+material_override = SubResource("Ferro")
+mesh = SubResource("AroExtremo")
+
+[node name="AroDaTampa" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0, 0.617, 0)
+material_override = SubResource("Ferro")
+mesh = SubResource("AroExtremo")
+
+[node name="Tampa" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0, 0.645, 0)
+material_override = SubResource("Tampa")
+mesh = SubResource("DiscoBarril")
+
+[node name="JuntaDaTampa0" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0, 0.65, -0.107)
+scale = Vector3(0.39, 0.013, 0.013)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="JuntaDaTampa1" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0, 0.65, 0)
+scale = Vector3(0.45, 0.013, 0.013)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="JuntaDaTampa2" type="MeshInstance3D" parent="BarrilPequeno"]
+position = Vector3(0, 0.65, 0.107)
+scale = Vector3(0.39, 0.013, 0.013)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="CanecaServida" type="Node3D" parent="."]
+position = Vector3(-0.73, 1.295, -0.23)
+rotation = Vector3(0, 0.3, 0)
+
+[node name="Caneca" type="MeshInstance3D" parent="CanecaServida"]
+position = Vector3(0, 0.111, 0)
+scale = Vector3(0.17, 0.222, 0.156)
+material_override = SubResource("Carvalho")
+mesh = SubResource("Bloco")
+
+[node name="AroDeBaixo" type="MeshInstance3D" parent="CanecaServida"]
+position = Vector3(0, 0.036, 0)
+scale = Vector3(0.184, 0.026, 0.168)
+material_override = SubResource("Ferro")
+mesh = SubResource("Bloco")
+
+[node name="AroDeCima" type="MeshInstance3D" parent="CanecaServida"]
+position = Vector3(0, 0.211, 0)
+scale = Vector3(0.19, 0.028, 0.173)
+material_override = SubResource("Latao")
+mesh = SubResource("Bloco")
+
+[node name="Espuma" type="MeshInstance3D" parent="CanecaServida"]
+position = Vector3(0, 0.231, 0)
+scale = Vector3(0.164, 0.019, 0.151)
+material_override = SubResource("Espuma")
+mesh = SubResource("Bloco")
+
+[node name="Bolha" type="MeshInstance3D" parent="CanecaServida"]
+position = Vector3(-0.033, 0.251, 0.02)
+scale = Vector3(0.071, 0.04, 0.068)
+material_override = SubResource("Espuma")
+mesh = SubResource("Bloco")
+
+[node name="TopoDaAsa" type="MeshInstance3D" parent="CanecaServida"]
+position = Vector3(0.112, 0.157, 0)
+scale = Vector3(0.073, 0.026, 0.046)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="BaseDaAsa" type="MeshInstance3D" parent="CanecaServida"]
+position = Vector3(0.112, 0.079, 0)
+scale = Vector3(0.073, 0.026, 0.046)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Asa" type="MeshInstance3D" parent="CanecaServida"]
+position = Vector3(0.145, 0.118, 0)
+scale = Vector3(0.029, 0.102, 0.045)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="CanecaDoMalte" type="Node3D" parent="."]
+position = Vector3(-0.43, 1.295, -0.22)
+rotation = Vector3(0, -0.66, 0)
+
+[node name="Caneca" type="MeshInstance3D" parent="CanecaDoMalte"]
+position = Vector3(0, 0.111, 0)
+scale = Vector3(0.17, 0.222, 0.156)
+material_override = SubResource("Carvalho")
+mesh = SubResource("Bloco")
+
+[node name="AroDeBaixo" type="MeshInstance3D" parent="CanecaDoMalte"]
+position = Vector3(0, 0.036, 0)
+scale = Vector3(0.184, 0.026, 0.168)
+material_override = SubResource("Ferro")
+mesh = SubResource("Bloco")
+
+[node name="AroDeCima" type="MeshInstance3D" parent="CanecaDoMalte"]
+position = Vector3(0, 0.211, 0)
+scale = Vector3(0.19, 0.028, 0.173)
+material_override = SubResource("Latao")
+mesh = SubResource("Bloco")
+
+[node name="Espuma" type="MeshInstance3D" parent="CanecaDoMalte"]
+position = Vector3(0, 0.231, 0)
+scale = Vector3(0.164, 0.019, 0.151)
+material_override = SubResource("Espuma")
+mesh = SubResource("Bloco")
+
+[node name="Bolha" type="MeshInstance3D" parent="CanecaDoMalte"]
+position = Vector3(-0.033, 0.251, 0.02)
+scale = Vector3(0.071, 0.04, 0.068)
+material_override = SubResource("Espuma")
+mesh = SubResource("Bloco")
+
+[node name="TopoDaAsa" type="MeshInstance3D" parent="CanecaDoMalte"]
+position = Vector3(0.112, 0.157, 0)
+scale = Vector3(0.073, 0.026, 0.046)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="BaseDaAsa" type="MeshInstance3D" parent="CanecaDoMalte"]
+position = Vector3(0.112, 0.079, 0)
+scale = Vector3(0.073, 0.026, 0.046)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Asa" type="MeshInstance3D" parent="CanecaDoMalte"]
+position = Vector3(0.145, 0.118, 0)
+scale = Vector3(0.029, 0.102, 0.045)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="CanecaDaCasa" type="Node3D" parent="."]
+position = Vector3(0.71, 1.295, 0.32)
+rotation = Vector3(0, 1.1, 0)
+
+[node name="Caneca" type="MeshInstance3D" parent="CanecaDaCasa"]
+position = Vector3(0, 0.111, 0)
+scale = Vector3(0.17, 0.222, 0.156)
+material_override = SubResource("Carvalho")
+mesh = SubResource("Bloco")
+
+[node name="AroDeBaixo" type="MeshInstance3D" parent="CanecaDaCasa"]
+position = Vector3(0, 0.036, 0)
+scale = Vector3(0.184, 0.026, 0.168)
+material_override = SubResource("Ferro")
+mesh = SubResource("Bloco")
+
+[node name="AroDeCima" type="MeshInstance3D" parent="CanecaDaCasa"]
+position = Vector3(0, 0.211, 0)
+scale = Vector3(0.19, 0.028, 0.173)
+material_override = SubResource("Latao")
+mesh = SubResource("Bloco")
+
+[node name="Agua" type="MeshInstance3D" parent="CanecaDaCasa"]
+position = Vector3(0, 0.221, 0)
+scale = Vector3(0.164, 0.017, 0.151)
+material_override = SubResource("Agua")
+mesh = SubResource("Bloco")
+[node name="TopoDaAsa" type="MeshInstance3D" parent="CanecaDaCasa"]
+position = Vector3(0.112, 0.157, 0)
+scale = Vector3(0.073, 0.026, 0.046)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="BaseDaAsa" type="MeshInstance3D" parent="CanecaDaCasa"]
+position = Vector3(0.112, 0.079, 0)
+scale = Vector3(0.073, 0.026, 0.046)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Asa" type="MeshInstance3D" parent="CanecaDaCasa"]
+position = Vector3(0.145, 0.118, 0)
+scale = Vector3(0.029, 0.102, 0.045)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="GengibreArdido" type="Node3D" parent="."]
+position = Vector3(0.54, 1.295, -0.24)
+rotation = Vector3(0, -0.13, 0)
+scale = Vector3(0.84, 0.82, 0.84)
+
+[node name="Corpo" type="MeshInstance3D" parent="GengibreArdido"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="GengibreArdido"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="GengibreArdido"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="GengibreArdido"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="GengibreArdido"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="GengibreArdido"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="GengibreArdido"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAmbar")
+mesh = SubResource("Bloco")
+
+[node name="MalteDePedra" type="Node3D" parent="."]
+position = Vector3(0.77, 1.295, -0.23)
+rotation = Vector3(0, 0.19, 0)
+scale = Vector3(1, 0.91, 1)
+
+[node name="Corpo" type="MeshInstance3D" parent="MalteDePedra"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="MalteDePedra"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="MalteDePedra"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="MalteDePedra"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="MalteDePedra"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="MalteDePedra"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="MalteDePedra"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVerde")
+mesh = SubResource("Bloco")
+
+[node name="EspumaDeOgro" type="Node3D" parent="."]
+position = Vector3(0.99, 1.295, -0.22)
+rotation = Vector3(0, -0.03, 0)
+scale = Vector3(0.83, 0.7, 0.83)
+
+[node name="Corpo" type="MeshInstance3D" parent="EspumaDeOgro"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="EspumaDeOgro"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="EspumaDeOgro"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="EspumaDeOgro"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="EspumaDeOgro"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="EspumaDeOgro"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="EspumaDeOgro"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVinho")
+mesh = SubResource("Bloco")
+
+[node name="PrateleiraEsquerda" type="Node3D" parent="."]
+position = Vector3(-1.46, 1.24, -1.23)
+
+[node name="Fundo" type="MeshInstance3D" parent="PrateleiraEsquerda"]
+position = Vector3(0, 0.72, -0.11)
+scale = Vector3(1.03, 1.61, 0.09)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="Montante0" type="MeshInstance3D" parent="PrateleiraEsquerda"]
+position = Vector3(-0.515, 0.72, 0.025)
+scale = Vector3(0.066, 1.61, 0.35)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="Montante1" type="MeshInstance3D" parent="PrateleiraEsquerda"]
+position = Vector3(0.515, 0.72, 0.025)
+scale = Vector3(0.066, 1.61, 0.35)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="Tabua0" type="MeshInstance3D" parent="PrateleiraEsquerda"]
+position = Vector3(0, 0, 0.025)
+scale = Vector3(1.03, 0.057, 0.33)
+material_override = SubResource("Carvalho")
+mesh = SubResource("Bloco")
+
+[node name="Friso0" type="MeshInstance3D" parent="PrateleiraEsquerda"]
+position = Vector3(0, 0, 0.192)
+scale = Vector3(1.03, 0.064, 0.042)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa0_0" type="Node3D" parent="PrateleiraEsquerda"]
+position = Vector3(-0.309, 0.028, 0.045)
+rotation = Vector3(0, -0.15, 0)
+scale = Vector3(0.83, 0.55, 0.87)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_0"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_0"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_0"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_0"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_0"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_0"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_0"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVerde")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa0_1" type="Node3D" parent="PrateleiraEsquerda"]
+position = Vector3(-0.103, 0.028, 0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.59, 0.99)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_1"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_1"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_1"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_1"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_1"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_1"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_1"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa0_2" type="Node3D" parent="PrateleiraEsquerda"]
+position = Vector3(0.103, 0.028, 0.045)
+rotation = Vector3(0, 0.15, 0)
+scale = Vector3(1.07, 0.63, 0.87)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_2"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_2"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_2"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_2"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_2"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_2"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_2"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVinho")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa0_3" type="Node3D" parent="PrateleiraEsquerda"]
+position = Vector3(0.309, 0.028, 0.1)
+rotation = Vector3(0, -0.15, 0)
+scale = Vector3(0.83, 0.55, 0.99)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_3"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_3"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_3"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_3"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_3"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_3"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa0_3"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAzul")
+mesh = SubResource("Bloco")
+
+[node name="Tabua1" type="MeshInstance3D" parent="PrateleiraEsquerda"]
+position = Vector3(0, 0.485, 0.025)
+scale = Vector3(1.03, 0.057, 0.33)
+material_override = SubResource("Carvalho")
+mesh = SubResource("Bloco")
+
+[node name="Friso1" type="MeshInstance3D" parent="PrateleiraEsquerda"]
+position = Vector3(0, 0.485, 0.192)
+scale = Vector3(1.03, 0.064, 0.042)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa1_0" type="Node3D" parent="PrateleiraEsquerda"]
+position = Vector3(-0.309, 0.513, 0.1)
+rotation = Vector3(0, -0.15, 0)
+scale = Vector3(0.83, 0.925, 0.87)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_0"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_0"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_0"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_0"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_0"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_0"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_0"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAzul")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa1_1" type="Node3D" parent="PrateleiraEsquerda"]
+position = Vector3(-0.103, 0.513, 0.045)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.965, 0.99)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_1"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_1"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_1"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_1"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_1"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_1"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_1"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVerde")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa1_2" type="Node3D" parent="PrateleiraEsquerda"]
+position = Vector3(0.103, 0.513, 0.1)
+rotation = Vector3(0, 0.15, 0)
+scale = Vector3(1.07, 1.005, 0.87)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_2"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_2"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_2"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_2"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_2"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_2"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_2"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa1_3" type="Node3D" parent="PrateleiraEsquerda"]
+position = Vector3(0.309, 0.513, 0.045)
+rotation = Vector3(0, -0.15, 0)
+scale = Vector3(0.83, 0.925, 0.99)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_3"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_3"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_3"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_3"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_3"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_3"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraEsquerda/Garrafa1_3"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVinho")
+mesh = SubResource("Bloco")
+
+[node name="Tabua2" type="MeshInstance3D" parent="PrateleiraEsquerda"]
+position = Vector3(0, 0.97, 0.025)
+scale = Vector3(1.03, 0.057, 0.33)
+material_override = SubResource("Carvalho")
+mesh = SubResource("Bloco")
+
+[node name="Friso2" type="MeshInstance3D" parent="PrateleiraEsquerda"]
+position = Vector3(0, 0.97, 0.192)
+scale = Vector3(1.03, 0.064, 0.042)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="PrateleiraDireita" type="Node3D" parent="."]
+position = Vector3(0.82, 1.24, -1.23)
+
+[node name="Fundo" type="MeshInstance3D" parent="PrateleiraDireita"]
+position = Vector3(0, 0.72, -0.11)
+scale = Vector3(1.36, 1.61, 0.09)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="Montante0" type="MeshInstance3D" parent="PrateleiraDireita"]
+position = Vector3(-0.68, 0.72, 0.025)
+scale = Vector3(0.066, 1.61, 0.35)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="Montante1" type="MeshInstance3D" parent="PrateleiraDireita"]
+position = Vector3(0.68, 0.72, 0.025)
+scale = Vector3(0.066, 1.61, 0.35)
+material_override = SubResource("MadeiraEscura")
+mesh = SubResource("Bloco")
+
+[node name="Tabua0" type="MeshInstance3D" parent="PrateleiraDireita"]
+position = Vector3(0, 0, 0.025)
+scale = Vector3(1.36, 0.057, 0.33)
+material_override = SubResource("Carvalho")
+mesh = SubResource("Bloco")
+
+[node name="Friso0" type="MeshInstance3D" parent="PrateleiraDireita"]
+position = Vector3(0, 0, 0.192)
+scale = Vector3(1.36, 0.064, 0.042)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa0_0" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(-0.485714, 0.028, 0.045)
+rotation = Vector3(0, -0.15, 0)
+scale = Vector3(0.83, 0.55, 0.87)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_0"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_0"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_0"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_0"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_0"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_0"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_0"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVerde")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa0_1" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(-0.291429, 0.028, 0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.59, 0.99)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_1"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_1"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_1"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_1"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_1"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_1"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_1"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa0_2" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(-0.097143, 0.028, 0.045)
+rotation = Vector3(0, 0.15, 0)
+scale = Vector3(1.07, 0.63, 0.87)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_2"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_2"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_2"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_2"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_2"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_2"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_2"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVinho")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa0_3" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(0.097143, 0.028, 0.1)
+rotation = Vector3(0, -0.15, 0)
+scale = Vector3(0.83, 0.55, 0.99)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_3"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_3"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_3"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_3"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_3"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_3"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_3"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAzul")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa0_4" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(0.291429, 0.028, 0.045)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.59, 0.87)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_4"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_4"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_4"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_4"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_4"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_4"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_4"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVerde")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa0_5" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(0.485714, 0.028, 0.1)
+rotation = Vector3(0, 0.15, 0)
+scale = Vector3(1.07, 0.63, 0.99)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_5"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_5"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_5"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_5"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_5"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_5"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa0_5"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Tabua1" type="MeshInstance3D" parent="PrateleiraDireita"]
+position = Vector3(0, 0.485, 0.025)
+scale = Vector3(1.36, 0.057, 0.33)
+material_override = SubResource("Carvalho")
+mesh = SubResource("Bloco")
+
+[node name="Friso1" type="MeshInstance3D" parent="PrateleiraDireita"]
+position = Vector3(0, 0.485, 0.192)
+scale = Vector3(1.36, 0.064, 0.042)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa1_0" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(-0.485714, 0.513, 0.1)
+rotation = Vector3(0, -0.15, 0)
+scale = Vector3(0.83, 0.925, 0.87)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_0"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_0"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_0"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_0"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_0"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_0"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_0"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAzul")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa1_1" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(-0.291429, 0.513, 0.045)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.965, 0.99)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_1"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_1"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_1"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_1"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_1"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_1"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_1"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVerde")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa1_2" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(-0.097143, 0.513, 0.1)
+rotation = Vector3(0, 0.15, 0)
+scale = Vector3(1.07, 1.005, 0.87)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_2"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_2"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_2"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_2"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_2"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_2"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_2"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa1_3" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(0.097143, 0.513, 0.045)
+rotation = Vector3(0, -0.15, 0)
+scale = Vector3(0.83, 0.925, 0.99)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_3"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_3"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_3"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_3"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_3"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_3"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_3"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVinho")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa1_4" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(0.291429, 0.513, 0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.965, 0.87)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_4"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_4"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_4"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_4"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_4"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_4"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_4"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAzul")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa1_5" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(0.485714, 0.513, 0.045)
+rotation = Vector3(0, 0.15, 0)
+scale = Vector3(1.07, 1.005, 0.99)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_5"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_5"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_5"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_5"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_5"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_5"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa1_5"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVerde")
+mesh = SubResource("Bloco")
+
+[node name="Tabua2" type="MeshInstance3D" parent="PrateleiraDireita"]
+position = Vector3(0, 0.97, 0.025)
+scale = Vector3(1.36, 0.057, 0.33)
+material_override = SubResource("Carvalho")
+mesh = SubResource("Bloco")
+
+[node name="Friso2" type="MeshInstance3D" parent="PrateleiraDireita"]
+position = Vector3(0, 0.97, 0.192)
+scale = Vector3(1.36, 0.064, 0.042)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa2_0" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(-0.485714, 0.998, 0.045)
+rotation = Vector3(0, -0.15, 0)
+scale = Vector3(0.83, 0.775, 0.87)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_0"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_0"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_0"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_0"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_0"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_0"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_0"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVinho")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa2_1" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(-0.291429, 0.998, 0.1)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.815, 0.99)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_1"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_1"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_1"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_1"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_1"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_1"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_1"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAzul")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa2_2" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(-0.097143, 0.998, 0.045)
+rotation = Vector3(0, 0.15, 0)
+scale = Vector3(1.07, 0.855, 0.87)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_2"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_2"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_2"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_2"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_2"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_2"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVerde")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_2"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVerde")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa2_3" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(0.097143, 0.998, 0.1)
+rotation = Vector3(0, -0.15, 0)
+scale = Vector3(0.83, 0.775, 0.99)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_3"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_3"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_3"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_3"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_3"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_3"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_3"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAmbar")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa2_4" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(0.291429, 0.998, 0.045)
+rotation = Vector3(0, 0, 0)
+scale = Vector3(0.95, 0.815, 0.87)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_4"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_4"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_4"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_4"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_4"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_4"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroVinho")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_4"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoVinho")
+mesh = SubResource("Bloco")
+
+[node name="Garrafa2_5" type="Node3D" parent="PrateleiraDireita"]
+position = Vector3(0.485714, 0.998, 0.1)
+rotation = Vector3(0, 0.15, 0)
+scale = Vector3(1.07, 0.855, 0.99)
+
+[node name="Corpo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_5"]
+position = Vector3(0, 0.157, 0)
+scale = Vector3(0.139, 0.31, 0.128)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Ombro" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_5"]
+position = Vector3(0, 0.32, 0)
+scale = Vector3(0.108, 0.065, 0.101)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Gargalo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_5"]
+position = Vector3(0, 0.386, 0)
+scale = Vector3(0.066, 0.092, 0.065)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Rolha" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_5"]
+position = Vector3(0, 0.447, 0)
+scale = Vector3(0.081, 0.044, 0.075)
+material_override = SubResource("Rolha")
+mesh = SubResource("Bloco")
+
+[node name="Rotulo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_5"]
+position = Vector3(0, 0.145, 0.067)
+scale = Vector3(0.115, 0.105, 0.013)
+material_override = SubResource("Papel")
+mesh = SubResource("Bloco")
+
+[node name="Selo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_5"]
+position = Vector3(0, 0.154, 0.076)
+scale = Vector3(0.031, 0.039, 0.01)
+material_override = SubResource("VidroAzul")
+mesh = SubResource("Bloco")
+
+[node name="Reflexo" type="MeshInstance3D" parent="PrateleiraDireita/Garrafa2_5"]
+position = Vector3(-0.048, 0.248, 0.066)
+scale = Vector3(0.013, 0.061, 0.01)
+material_override = SubResource("ReflexoAzul")
+mesh = SubResource("Bloco")
+
+[node name="Tabua3" type="MeshInstance3D" parent="PrateleiraDireita"]
+position = Vector3(0, 1.455, 0.025)
+scale = Vector3(1.36, 0.057, 0.33)
+material_override = SubResource("Carvalho")
+mesh = SubResource("Bloco")
+
+[node name="Friso3" type="MeshInstance3D" parent="PrateleiraDireita"]
+position = Vector3(0, 1.455, 0.192)
+scale = Vector3(1.36, 0.064, 0.042)
+material_override = SubResource("Borda")
+mesh = SubResource("Bloco")

@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://eggafew8btfe"]
+
+[ext_resource type="Script" uid="uid://cfujvgb20vbdn" path="res://game/taverna/duelo.gd" id="1"]
+[ext_resource type="Script" uid="uid://ckweswc5f6511" path="res://game/taverna/taverna.gd" id="2"]
+[ext_resource type="Script" uid="uid://ckfw1nygpaj78" path="res://game/taverna/mao.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://dfu7ln0ey5vub" path="res://game/taverna/voxel/pedra_voxel.svg" id="3_irxpc"]
+[ext_resource type="PackedScene" uid="uid://bl3ga3y1l6qpj" path="res://game/taverna/voxel/taverna_voxel.tscn" id="4"]
+[ext_resource type="Script" uid="uid://c58p56dla27he" path="res://game/taverna/plateia.gd" id="5"]
+
+[ext_resource type="Resource" path="res://game/taverna/equilibrio_duelo.tres" id="equilibrio"]
+
+[sub_resource type="StandardMaterial3D" id="tile"]
+albedo_texture = ExtResource("3_irxpc")
+uv1_scale = Vector3(4, 4, 4)
+texture_filter = 0
+
+[sub_resource type="BoxMesh" id="box"]
+
+[sub_resource type="StandardMaterial3D" id="dark"]
+albedo_color = Color(0.188, 0.114, 0.106, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="oak"]
+albedo_color = Color(0.376, 0.208, 0.137, 1)
+roughness = 0.89
+
+[node name="Duelo" type="Node3D" unique_id=881339100]
+script = ExtResource("1")
+equilibrio = ExtResource("equilibrio")
+
+[node name="Camera" type="Camera3D" parent="." unique_id=1134117725]
+transform = Transform3D(-0.13516939, 0.064358115, -0.98873013, -1.736595e-09, 0.99788827, 0.06495423, 0.9908225, 0.008779826, -0.13488394, -2.5, 1.92, 0.4771812)
+current = true
+fov = 68.0
+
+[node name="DescansoMao" type="Marker3D" parent="Camera" unique_id=1811427802]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.52, -0.27, -0.9)
+
+[node name="CabecaJogador" type="Marker3D" parent="Camera" unique_id=216625370]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3.6)
+
+[node name="SalaVoxel" parent="." unique_id=1160361865 instance=ExtResource("4")]
+
+[node name="Piso" parent="SalaVoxel" index="0" unique_id=191023041]
+transform = Transform3D(11, 0, 0, 0, 0.24, 0, 0, 0, 15.236011, 0, -0.12, 0)
+
+[node name="ParedeEsquerda" parent="SalaVoxel" index="28" unique_id=1094202323]
+transform = Transform3D(0.25, 0, 0, 0, 3.8, 0, 0, 0, 14.947226, -5.5, 1.9, 0)
+
+[node name="ParedeDireita" parent="SalaVoxel" index="29" unique_id=1158200917]
+transform = Transform3D(0.25, 0, 0, 0, 3.8, 0, 0, 0, 12.848886, 5.5, 1.9, 0)
+
+[node name="CameraFixa" parent="SalaVoxel" index="36" unique_id=1365463217]
+current = false
+
+[node name="MesaDuelo" parent="SalaVoxel" index="40" unique_id=2111182468]
+transform = Transform3D(0.53, 0, 0, 0, 1, 0, 0, 0, 0.53, 0, 0, 0.8107269)
+
+[node name="MesaLateral" parent="SalaVoxel" index="41" unique_id=814693554]
+position = Vector3(-1.49, 0.09513044, 2.99)
+rotation = Vector3(0, -2.58, 0)
+
+[node name="LanternaMesa" parent="SalaVoxel" index="45" unique_id=133603838]
+transform = Transform3D(0.72, 0, 0, 0, 0.72, 0, 0, 0, 0.72, -0.1, 0.9886, 0.88)
+
+[node name="Alquimista" parent="SalaVoxel" index="47" unique_id=1569454304]
+transform = Transform3D(-0.9717032, 0, 0.23620509, 0, 1, 0, -0.23620509, 0, -0.9717032, -0.6942625, 0.026, 3.464697)
+
+[node name="Teto" parent="SalaVoxel" index="49" unique_id=1513031041]
+position = Vector3(0, 0, 0.9)
+scale = Vector3(1, 1, 1.2)
+
+[node name="ParedeFundo2" type="MeshInstance3D" parent="SalaVoxel" unique_id=2075067811]
+transform = Transform3D(11, 0, 0, 0, 3.8, 0, 0, 0, 0.25, -0.00015354156, 1.9089226, 6.296636)
+material_override = SubResource("tile")
+mesh = SubResource("box")
+
+[node name="Pilar_5" type="MeshInstance3D" parent="SalaVoxel" unique_id=1174124179]
+transform = Transform3D(0.21, 0, 0, 0, 3.8, 0, 0, 0, 0.32, 0, 1.9, -4.3)
+material_override = SubResource("dark")
+mesh = SubResource("box")
+
+[node name="Viga2" type="MeshInstance3D" parent="SalaVoxel" unique_id=1645081785]
+transform = Transform3D(11, 0, 0, 0, 0.27, 0, 0, 0, 0.35, 0, 3.48, -4.29)
+material_override = SubResource("oak")
+mesh = SubResource("box")
+
+[node name="PosicoesDuelo" type="Node3D" parent="." unique_id=1893506719]
+
+[node name="Desafiante" type="Marker3D" parent="PosicoesDuelo" unique_id=770966201]
+transform = Transform3D(0.8020958, 0, -0.59719545, 0, 1, 0, 0.59719545, 0, 0.8020958, 0.845464, 1.47, 0.65)
+
+[node name="NoBalcao" type="Marker3D" parent="PosicoesDuelo" unique_id=1408018074]
+transform = Transform3D(0.9939316, -0.012027499, 0.10934043, 0, 0.9940043, 0.10934095, -0.109999955, -0.108677424, 0.98797226, -1.72, 1.76, -0.95)
+
+[node name="NoAlquimista" type="Marker3D" parent="PosicoesDuelo" unique_id=1793185169]
+transform = Transform3D(-0.67889285, 0.09667743, -0.7278448, 0, 0.99129355, 0.13167053, 0.7342374, 0.08939018, -0.6729821, -1.88, 1.74, 1.6)
+
+[node name="Plateia" type="Node3D" parent="." unique_id=558058754]
+script = ExtResource("5")
+
+[node name="Lugar1" type="Marker3D" parent="Plateia" unique_id=212149150]
+transform = Transform3D(0.3623577, 0, 0.9320391, 0, 1, 0, -0.9320391, 0, 0.3623577, -2.45, 1.54, -0.7)
+
+[node name="Lugar2" type="Marker3D" parent="Plateia" unique_id=1167463045]
+transform = Transform3D(0.20923865, 0, 0.9778646, 0, 1, 0, -0.9778646, 0, 0.20923865, -3.36, 1.81, -0.9)
+
+[node name="Lugar3" type="Marker3D" parent="Plateia" unique_id=1840888561]
+transform = Transform3D(0.050774503, 0, 0.99871016, 0, 1, 0, -0.99871016, 0, 0.050774503, -4.17, 1.45, -0.23)
+
+[node name="Lugar4" type="Marker3D" parent="Plateia" unique_id=1746749403]
+transform = Transform3D(-0.1089867, 0, 0.99404323, 0, 1, 0, -0.99404323, 0, -0.1089867, -4.36, 1.65, 0.79)
+
+[node name="Lugar5" type="Marker3D" parent="Plateia" unique_id=1186823214]
+transform = Transform3D(-0.2659639, 0, 0.963983, 0, 1, 0, -0.963983, 0, -0.2659639, -3.92, 1.5, 1.77)
+
+[node name="Lugar6" type="Marker3D" parent="Plateia" unique_id=578039265]
+transform = Transform3D(-0.41614684, 0, 0.9092974, 0, 1, 0, -0.9092974, 0, -0.41614684, -3.03, 1.51, 2.06)
+
+[node name="Lugar7" type="Marker3D" parent="Plateia" unique_id=484879119]
+transform = Transform3D(0.90896577, 0, -0.4168708, 0, 1, 0, 0.4168708, 0, 0.90896577, 1.9439137, 1.62, -1.12)
+
+[node name="Lugar8" type="Marker3D" parent="Plateia" unique_id=1419783340]
+transform = Transform3D(0.8309407, 0, -0.556361, 0, 1, 0, 0.556361, 0, 0.8309407, 2.43, 1.85, -1.65)
+
+[node name="Lugar9" type="Marker3D" parent="Plateia" unique_id=1136408417]
+transform = Transform3D(0.7384685, 0, -0.6742879, 0, 1, 0, 0.6742879, 0, 0.7384685, 3.85, 1.62, -0.95)
+
+[node name="Lugar10" type="Marker3D" parent="Plateia" unique_id=1148020024]
+transform = Transform3D(0.90896577, 0, -0.4168708, 0, 1, 0, 0.4168708, 0, 0.90896577, 1.9439137, 1.62, 0.56662524)
+
+[node name="Lugar11" type="Marker3D" parent="Plateia" unique_id=480698898]
+transform = Transform3D(0.8309407, 0, -0.556361, 0, 1, 0, 0.556361, 0, 0.8309407, 2.43, 1.85, 0.036625266)
+
+[node name="Lugar12" type="Marker3D" parent="Plateia" unique_id=538832578]
+transform = Transform3D(0.7384685, 0, -0.6742879, 0, 1, 0, 0.6742879, 0, 0.7384685, 3.85, 1.62, 0.73662525)
+
+[node name="Lugar13" type="Marker3D" parent="Plateia" unique_id=1142619662]
+transform = Transform3D(0.90896577, 0, -0.4168708, 0, 1, 0, 0.4168708, 0, 0.90896577, 1.9439137, 1.62, 1.9812499)
+
+[node name="Lugar14" type="Marker3D" parent="Plateia" unique_id=748742399]
+transform = Transform3D(0.8309407, 0, -0.556361, 0, 1, 0, 0.556361, 0, 0.8309407, 2.43, 1.85, 1.45125)
+
+[node name="Lugar15" type="Marker3D" parent="Plateia" unique_id=1008082722]
+transform = Transform3D(0.7384685, 0, -0.6742879, 0, 1, 0, 0.6742879, 0, 0.7384685, 3.85, 1.62, 2.15125)
+
+[node name="Taverna" type="Node3D" parent="." unique_id=444035041]
+script = ExtResource("2")
+
+[node name="Mao" type="Node3D" parent="." unique_id=1925596457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.65, 1.55, 0.63)
+script = ExtResource("3")
+
+[editable path="SalaVoxel"]

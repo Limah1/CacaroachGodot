@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/mansao/mundo/ajustes_enxame.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+limite_inicial = 22
+tamanho_leva_inicial = 2
+intervalo_inicial = 1.55
+limite_quarto_aberto = 40
+tamanho_leva_quarto_aberto = 4
+intervalo_quarto_aberto = 2.1

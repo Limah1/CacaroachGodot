@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://game/mansao/mundo/mundo.gd" id="1"]
+[ext_resource type="Resource" path="res://game/mansao/mundo/infestacao.tres" id="2"]
+
+[node name="Mansao" type="Node3D"]
+script = ExtResource("1")
+enxame_config = ExtResource("2")
+
+[node name="Inicio" type="Marker3D" parent="."]
+position = Vector3(0, 0.04, 6)
+
+[node name="Bancada" type="Marker3D" parent="."]
+position = Vector3(-9.5, 1.05, 4.4)

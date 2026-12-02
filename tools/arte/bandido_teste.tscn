@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://game/taverna/duelo.tscn" id="1"]
+[ext_resource type="Script" path="res://tools/arte/bandido_teste.gd" id="2"]
+
+[node name="BandidoTeste" type="Node"]
+script = ExtResource("2")
+
+[node name="Duelo" parent="." instance=ExtResource("1")]

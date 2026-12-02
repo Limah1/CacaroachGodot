@@ -1,0 +1,27 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://game/taverna/equilibrio_duelo.gd" id="1"]
+[ext_resource type="Script" path="res://game/taverna/atributos_desafiante.gd" id="2"]
+
+[sub_resource type="Resource" id="Ladrao"]
+resource_name = "Ladrão de capuz"
+script = ExtResource("2")
+
+[sub_resource type="Resource" id="Cavaleiro"]
+resource_name = "Cavaleiro de elmo frouxo"
+script = ExtResource("2")
+vida = 90
+premio = 20
+
+[sub_resource type="Resource" id="Orc"]
+resource_name = "Orc cobrador de pedágio"
+script = ExtResource("2")
+vida = 160
+premio = 35
+
+[resource]
+resource_name = "Equilíbrio do duelo"
+script = ExtResource("1")
+ladrao = SubResource("Ladrao")
+cavaleiro = SubResource("Cavaleiro")
+orc = SubResource("Orc")

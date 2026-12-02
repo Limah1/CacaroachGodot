@@ -1,0 +1,5 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://game/taverna/voxel/mesa_lateral.tscn" id="mesa_redonda"]
+
+[node name="MesaDuelo" instance=ExtResource("mesa_redonda")]

@@ -1,0 +1,93 @@
+[gd_scene format=3]
+
+
+[sub_resource type="StandardMaterial3D" id="iron"]
+albedo_color = Color(0.220, 0.200, 0.235, 1)
+roughness = 0.89
+
+[sub_resource type="StandardMaterial3D" id="sun"]
+albedo_color = Color(1.000, 0.800, 0.400, 1)
+roughness = 0.89
+emission_enabled = true
+emission = Color(1.000, 0.800, 0.400, 1)
+emission_energy_multiplier = 0.85
+
+[sub_resource type="StandardMaterial3D" id="gold"]
+albedo_color = Color(0.749, 0.545, 0.263, 1)
+roughness = 0.89
+
+[sub_resource type="BoxMesh" id="box"]
+
+[node name="Arandela" type="Node3D"]
+
+[node name="Base" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.03, 0)
+scale = Vector3(0.39, 0.07, 0.39)
+mesh = SubResource("box")
+material_override = SubResource("iron")
+
+[node name="Vidro" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.24, 0)
+scale = Vector3(0.26, 0.35, 0.26)
+mesh = SubResource("box")
+material_override = SubResource("sun")
+
+[node name="Haste_0" type="MeshInstance3D" parent="."]
+position = Vector3(-0.15, 0.24, 0.15)
+scale = Vector3(0.035, 0.36, 0.035)
+mesh = SubResource("box")
+material_override = SubResource("iron")
+
+[node name="Haste_1" type="MeshInstance3D" parent="."]
+position = Vector3(0.15, 0.24, 0.15)
+scale = Vector3(0.035, 0.36, 0.035)
+mesh = SubResource("box")
+material_override = SubResource("iron")
+
+[node name="Haste_2" type="MeshInstance3D" parent="."]
+position = Vector3(-0.15, 0.24, -0.15)
+scale = Vector3(0.035, 0.36, 0.035)
+mesh = SubResource("box")
+material_override = SubResource("iron")
+
+[node name="Haste_3" type="MeshInstance3D" parent="."]
+position = Vector3(0.15, 0.24, -0.15)
+scale = Vector3(0.035, 0.36, 0.035)
+mesh = SubResource("box")
+material_override = SubResource("iron")
+
+[node name="Tampa" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.43, 0)
+scale = Vector3(0.4, 0.075, 0.4)
+mesh = SubResource("box")
+material_override = SubResource("iron")
+
+[node name="Coroa" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.5, 0)
+scale = Vector3(0.27, 0.08, 0.27)
+mesh = SubResource("box")
+material_override = SubResource("gold")
+
+[node name="Alca" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.59, 0)
+scale = Vector3(0.08, 0.13, 0.08)
+mesh = SubResource("box")
+material_override = SubResource("iron")
+
+[node name="Suporte" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.59, -0.21)
+scale = Vector3(0.065, 0.065, 0.42)
+mesh = SubResource("box")
+material_override = SubResource("iron")
+
+[node name="Placa" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.59, -0.41)
+scale = Vector3(0.18, 0.3, 0.065)
+mesh = SubResource("box")
+material_override = SubResource("iron")
+
+[node name="Luz" type="OmniLight3D" parent="."]
+position = Vector3(0, 0.22, 0.25)
+light_color = Color(1, 0.65, 0.29, 1)
+light_energy = 0.85
+omni_range = 3.8

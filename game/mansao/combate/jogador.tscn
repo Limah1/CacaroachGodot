@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://game/mansao/combate/jogador.gd" id="1"]
+[ext_resource type="Resource" path="res://game/mansao/combate/ajustes_armas.tres" id="2"]
+
+[sub_resource type="CapsuleShape3D" id="Capsula"]
+radius = 0.28
+height = 1.70
+
+[node name="Jogador" type="CharacterBody3D" groups=["jogador"]]
+collision_layer = 4
+collision_mask = 1
+floor_snap_length = 0.22
+script = ExtResource("1")
+ajustes = ExtResource("2")
+
+[node name="Corpo" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.85, 0)
+shape = SubResource("Capsula")
+
+[node name="Olhar" type="Node3D" parent="."]
+position = Vector3(0, 1.54, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Olhar"]
+current = true
+fov = 72.0
+near = 0.035

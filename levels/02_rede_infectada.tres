@@ -1,0 +1,149 @@
+[gd_resource type="Resource" script_class="LevelData" load_steps=23 format=3]
+
+[ext_resource type="Script" path="res://data/level_data.gd" id="1"]
+[ext_resource type="Script" path="res://data/block_data.gd" id="2"]
+
+[sub_resource type="Resource" id="Block_0"]
+script = ExtResource("2")
+cell = Vector2i(2, 2)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_1"]
+script = ExtResource("2")
+cell = Vector2i(5, 1)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_2"]
+script = ExtResource("2")
+cell = Vector2i(8, 3)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_3"]
+script = ExtResource("2")
+cell = Vector2i(11, 1)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_4"]
+script = ExtResource("2")
+cell = Vector2i(15, 2)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_5"]
+script = ExtResource("2")
+cell = Vector2i(17, 4)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_6"]
+script = ExtResource("2")
+cell = Vector2i(3, 6)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_7"]
+script = ExtResource("2")
+cell = Vector2i(6, 8)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_8"]
+script = ExtResource("2")
+cell = Vector2i(10, 6)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_9"]
+script = ExtResource("2")
+cell = Vector2i(13, 8)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_10"]
+script = ExtResource("2")
+cell = Vector2i(16, 7)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_11"]
+script = ExtResource("2")
+cell = Vector2i(2, 11)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_12"]
+script = ExtResource("2")
+cell = Vector2i(5, 12)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_13"]
+script = ExtResource("2")
+cell = Vector2i(14, 12)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_14"]
+script = ExtResource("2")
+cell = Vector2i(17, 11)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_15"]
+script = ExtResource("2")
+cell = Vector2i(8, 9)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_16"]
+script = ExtResource("2")
+cell = Vector2i(11, 9)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_17"]
+script = ExtResource("2")
+cell = Vector2i(5, 5)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_18"]
+script = ExtResource("2")
+cell = Vector2i(14, 5)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[sub_resource type="Resource" id="Block_19"]
+script = ExtResource("2")
+cell = Vector2i(9, 1)
+health = 3
+reward = 6
+color = Color(0.9568627450980393, 0.7333333333333333, 0.3843137254901961, 1)
+
+[resource]
+script = ExtResource("1")
+title = "Rede infectada"
+blocks = Array[ExtResource("2")]([SubResource("Block_0"), SubResource("Block_1"), SubResource("Block_2"), SubResource("Block_3"), SubResource("Block_4"), SubResource("Block_5"), SubResource("Block_6"), SubResource("Block_7"), SubResource("Block_8"), SubResource("Block_9"), SubResource("Block_10"), SubResource("Block_11"), SubResource("Block_12"), SubResource("Block_13"), SubResource("Block_14"), SubResource("Block_15"), SubResource("Block_16"), SubResource("Block_17"), SubResource("Block_18"), SubResource("Block_19")])

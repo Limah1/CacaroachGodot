@@ -1,0 +1,11 @@
+{
+  "character_id": "bandido",
+  "species_id": "bandido",
+  "variant_id": "capuz_de_la",
+  "role": "challenger",
+  "model": "bandido.glb",
+  "unit_scale": 1.0,
+  "godot_front": "+Z",
+  "expressions": ["neutral", "hit", "angry", "stunned"],
+  "animations": ["idle", "slap_reaction", "recover"]
+}
