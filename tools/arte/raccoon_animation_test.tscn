@@ -1,0 +1,92 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="PackedScene" path="res://art/characters/raccoon_explainer/raccoon_explainer.glb" id="1_raccoon"]
+[ext_resource type="Script" path="res://tools/arte/raccoon_animation_test.gd" id="2_controls"]
+
+[sub_resource type="Environment" id="Environment_studio"]
+background_mode = 1
+background_color = Color(0.075, 0.12, 0.16, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.87, 0.92, 1, 1)
+ambient_light_energy = 0.7
+
+[sub_resource type="StandardMaterial3D" id="Material_plinth"]
+albedo_color = Color(0.19, 0.29, 0.31, 1)
+roughness = 1.0
+
+[sub_resource type="CylinderMesh" id="Mesh_plinth"]
+material = SubResource("Material_plinth")
+top_radius = 2.1
+bottom_radius = 2.04
+height = 0.16
+radial_segments = 16
+rings = 0
+
+[sub_resource type="InputEventKey" id="Key_salute"]
+keycode = 49
+
+[sub_resource type="Shortcut" id="Shortcut_salute"]
+events = [SubResource("Key_salute")]
+
+[sub_resource type="InputEventKey" id="Key_jump"]
+keycode = 32
+
+[sub_resource type="Shortcut" id="Shortcut_jump"]
+events = [SubResource("Key_jump")]
+
+[node name="RaccoonAnimationTest" type="Node3D"]
+script = ExtResource("2_controls")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_studio")
+
+[node name="Plinth" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.08, 0)
+mesh = SubResource("Mesh_plinth")
+
+[node name="Raccoon" parent="." instance=ExtResource("1_raccoon")]
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.90, -0.52, 0)
+light_color = Color(1, 0.95, 0.85, 1)
+light_energy = 1.1
+shadow_enabled = true
+directional_shadow_max_distance = 14.0
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(1.05, 3.22, 8.2)
+rotation = Vector3(-0.145, 0.127, 0)
+projection = 1
+size = 5.9
+current = true
+
+[node name="Interface" type="CanvasLayer" parent="."]
+
+[node name="Controls" type="HBoxContainer" parent="Interface"]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -155.0
+offset_top = -62.0
+offset_right = 155.0
+offset_bottom = -18.0
+grow_horizontal = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="Salute" type="Button" parent="Interface/Controls"]
+custom_minimum_size = Vector2(142, 42)
+focus_mode = 0
+text = "Salute  [1]"
+shortcut = SubResource("Shortcut_salute")
+
+[node name="Jump" type="Button" parent="Interface/Controls"]
+custom_minimum_size = Vector2(142, 42)
+focus_mode = 0
+text = "Jump  [Space]"
+shortcut = SubResource("Shortcut_jump")
+
+[connection signal="pressed" from="Interface/Controls/Salute" to="." method="_play_clip" binds=[&"Salute"]]
+[connection signal="pressed" from="Interface/Controls/Jump" to="." method="_play_clip" binds=[&"Jump"]]
